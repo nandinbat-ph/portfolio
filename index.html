@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nandin-Erdene Batjargal, DDS | Portfolio v9</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:wght@400&family=Manrope:wght@400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#FAF9FD;--lav:#E4DDF8;--pink:#F3E0EB;--purple:#9381D9;--violet:#5145CD;--ink:#252337;--muted:#615d78;--silver:#c4c7d4;--paper:#fffefe;--line:rgba(37,35,55,.14);
+--iri:linear-gradient(115deg,#E4DDF8 0%,#F3E0EB 38%,#DCEBF6 68%,#E4DDF8 100%);--hand:"Caveat","Segoe Script",cursive;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--bg:#17142a;--lav:#2b2550;--pink:#3a2542;--purple:#b3a5f0;--violet:#a9a0ff;--ink:#efecfa;--muted:#b3aed0;--silver:#6b6985;--paper:#1f1b38;--line:rgba(239,236,250,.16);--iri:linear-gradient(115deg,#2b2550,#3a2542 40%,#233350 70%,#2b2550);color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Manrope","Inter",system-ui,sans-serif;overflow-x:hidden;-webkit-text-size-adjust:100%}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:500;margin:0;line-height:1.08}
+a{color:var(--violet);text-underline-offset:4px}
+button{font:inherit;color:inherit;cursor:pointer}
+:focus-visible{outline:2px solid var(--violet);outline-offset:4px}
+.skip{position:absolute;left:-999px;top:8px;background:var(--violet);color:#fff;padding:8px 14px;z-index:99}.skip:focus{left:8px}
+.wrap{max-width:1160px;margin:0 auto;padding:0 28px;position:relative}
+.hand{font-family:var(--hand);font-size:25px;line-height:1.1;color:var(--violet);font-weight:500}
+.rule{height:1px;background:linear-gradient(90deg,transparent,var(--silver),transparent);border:0;margin:0}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:50;background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;gap:22px;height:64px}
+.brand{font-family:"Cormorant Garamond",Georgia,serif;font-size:23px;font-weight:600;color:var(--ink);text-decoration:none;margin-right:auto;white-space:nowrap}
+nav ul{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+nav a{color:var(--ink);text-decoration:none;font-size:14px;padding:6px 0;background:linear-gradient(90deg,var(--purple),var(--violet)) 0 100%/0 1.5px no-repeat;transition:background-size .3s}
+nav a:hover{background-size:100% 1.5px}
+.plain{border:0;background:none;font-size:14px;padding:6px 0}.mbtn{display:none}
+/* hero: fits one desktop screen */
+.hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;min-height:calc(100svh - 64px);padding:20px 0}
+.blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.7;pointer-events:none;z-index:-1}
+.b1{width:420px;height:420px;background:#E4DDF8;right:-40px;top:20px}.b2{width:300px;height:300px;background:#F3E0EB;left:30%;bottom:-40px}
+:root[data-theme="dark"] .blob{opacity:.3}
+.logo{display:block;height:40px;width:auto;margin:0 0 22px}
+.logo.w{display:none}
+:root[data-theme="dark"] .logo.b{display:none}:root[data-theme="dark"] .logo.w{display:block}
+.welcome{display:block;transform:rotate(-2deg);transform-origin:left;margin:0 0 2px;font-size:30px}
+.hi{font-size:clamp(46px,min(6.4vw,11.5vh),92px);letter-spacing:-.02em;opacity:0;transform:translateY(14px);animation:up .9s ease .1s forwards}
+@keyframes up{to{opacity:1;transform:none}}
+.tag{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(23px,2.6vw,30px);margin:14px 0 0;max-width:22ch;color:var(--violet);font-style:italic;line-height:1.15}
+.creds{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(22px,2.2vw,27px);font-weight:600;margin:22px 0 22px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+.pill{display:inline-block;padding:11px 22px;border-radius:30px;border:1px solid var(--purple);color:var(--violet);text-decoration:none;font-weight:600;font-size:15.5px;transition:background .25s,transform .25s}
+.pill:hover{background:var(--lav);transform:translateY(-2px)}
+.pill.p{background:linear-gradient(115deg,var(--violet),var(--purple));border-color:transparent;color:#fff}
+.pill.p:hover{background:linear-gradient(115deg,var(--violet),var(--purple));filter:brightness(1.08)}
+.hlinks{display:flex;flex-wrap:wrap;gap:6px 24px}.hlinks a{font-weight:500;font-size:15.5px}
+.ann{position:absolute;left:-2%;top:41%;transform:rotate(-5deg);display:flex;align-items:flex-start;gap:4px;z-index:2}
+.ann svg{width:54px;height:44px;stroke:var(--violet);fill:none;stroke-width:1.5;stroke-linecap:round;margin-top:8px}
+.star{position:absolute;width:var(--s,10px);height:var(--s,10px);color:var(--c,#9381D9);opacity:.2;filter:drop-shadow(0 0 3px currentColor);animation:twinkle var(--d,6s) ease-in-out infinite;animation-delay:var(--l,0s);pointer-events:none}
+.star svg{display:block;width:100%;height:100%;fill:currentColor}
+@keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7) translate(0,0)}50%{opacity:.95;transform:scale(1.15) translate(5px,-7px)}}
+.orbit{position:relative;width:min(100%,calc(100svh - 64px - 56px));max-width:640px;aspect-ratio:1;margin:0 auto}
+.orbit>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
+.oe{fill:none;stroke:var(--silver);stroke-width:.3;transition:stroke .3s,stroke-width .3s}.oe.on{stroke:var(--violet);stroke-width:.55}
+.sat{fill:#9381D9;filter:drop-shadow(0 0 1.2px #9381D9) drop-shadow(0 0 3px rgba(147,129,217,.9))}
+.pt{position:absolute;left:50%;top:50%;width:34%;aspect-ratio:4/5;transform:translate(-50%,-50%);border-radius:50% 50% 46% 46%/42% 42% 58% 58%;overflow:hidden;background:var(--iri);border:1px solid var(--silver);box-shadow:0 20px 40px -20px rgba(81,69,205,.5)}
+.pt img{width:100%;height:100%;object-fit:cover;object-position:53% 36%;display:block}
+.node{position:absolute;transform:translate(-50%,-50%);text-decoration:none;color:var(--ink);opacity:0;animation:fin .7s ease forwards}
+.node::before{content:"";display:block;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--violet);margin:0 auto;transition:transform .3s,background .3s;animation:glow 3.4s ease-in-out infinite}
+@keyframes glow{0%,100%{box-shadow:0 0 6px rgba(147,129,217,.55)}50%{box-shadow:0 0 14px 3px rgba(147,129,217,.9)}}
+.node::after{content:"";position:absolute;inset:-16px}
+.node:hover::before,.node:focus-visible::before{background:var(--violet);transform:scale(1.35);animation:none;box-shadow:0 0 0 6px rgba(147,129,217,.28)}
+.nl{position:absolute;width:96px;font-family:"Cormorant Garamond",Georgia,serif;font-size:16.5px;font-weight:600;line-height:1.1;text-align:center;pointer-events:none}
+.nl.d{top:20px;left:50%;transform:translateX(-50%)}
+.nl.u{bottom:20px;left:50%;transform:translateX(-50%)}
+.nl.r{left:22px;top:50%;transform:translateY(-50%);text-align:left;width:100px}
+@keyframes fin{to{opacity:1}}
+/* sections */
+.sec{padding:76px 0;position:relative}
+.sh{margin-bottom:30px;max-width:60ch}
+.sh h2{font-size:clamp(36px,4.8vw,58px);letter-spacing:-.01em}
+.sh p{margin:10px 0 0;color:var(--muted)}
+.sh .hand{display:block;margin-top:6px;transform:rotate(-2deg)}
+.rv{opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}.rv.show{opacity:1;transform:none}
+/* story: journal entry */
+.journal{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:44px;align-items:start;max-width:1020px;margin:0 auto}
+.sheet{position:relative;z-index:1;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:30px 40px 30px 84px;font-family:"Lora",Georgia,serif;font-weight:400;font-size:17.5px;line-height:30px;background-image:repeating-linear-gradient(transparent 0 29px,rgba(147,129,217,.09) 29px 30px);box-shadow:0 30px 60px -40px rgba(81,69,205,.3)}
+.sheet::before{content:"";position:absolute;left:28px;top:30px;bottom:30px;width:14px;background:radial-gradient(circle at 7px 7px,var(--bg) 0 5px,var(--silver) 5.5px 7px,transparent 7.5px) 0 0/14px 60px repeat-y}
+.sheet::after{content:"";position:absolute;left:58px;top:0;bottom:0;width:1.5px;background:rgba(240,150,190,.4)}
+.sheet .start{display:block;font-size:23px;line-height:30px;transform:rotate(-1.2deg);transform-origin:left;margin:0}
+.sheet h2{font-size:clamp(30px,3.4vw,38px);line-height:60px;margin:0;color:var(--ink)}
+.sheet p{margin:0 0 30px}
+.sheet p.sign{font-family:var(--hand);font-size:24px;line-height:30px;color:var(--violet);margin:0;transform:rotate(-1deg);transform-origin:left}
+.pols{display:grid;gap:30px;padding-top:6px}
+.pol{margin:0;background:var(--paper);padding:9px 9px 6px;border:1px solid var(--line);box-shadow:0 14px 26px -18px rgba(37,35,55,.45);position:relative}
+.pol:nth-child(1){transform:rotate(-2deg)}
+.pol:nth-child(2){transform:rotate(1.6deg);margin-left:14px}
+.pol::before{content:"";position:absolute;left:50%;top:-8px;width:44px;height:14px;transform:translateX(-50%);background:linear-gradient(90deg,#dfe2ec,#f4f5fa,#dfe2ec);opacity:.9}
+.pol img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%}
+.pol:nth-child(1) img{aspect-ratio:4/5;object-position:47% 50%}
+.pol figcaption{font-family:var(--hand);font-size:19px;color:var(--ink);text-align:center;line-height:1.2;padding-top:4px}
+/* experience */
+.xgrid{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr);gap:56px;align-items:start}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:150px minmax(0,1fr)}
+.yr{font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;color:var(--violet);font-weight:600;padding-top:10px;line-height:1.2}
+.yr small{display:block;font-family:"Manrope",sans-serif;font-size:12.5px;font-weight:500;color:var(--muted)}
+.ent{position:relative;border-left:1px solid var(--silver);padding:6px 0 10px 24px}
+.ent::before{content:"";position:absolute;left:-5px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--violet);box-shadow:0 0 6px rgba(147,129,217,.5);transition:background .25s,transform .25s}
+.ent:hover::before,.ent:focus-within::before{background:var(--violet);transform:scale(1.3)}
+.ent .t{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(21px,2.2vw,25px);font-weight:600;line-height:1.15;color:var(--ink);text-decoration:none}
+a.t{background:linear-gradient(90deg,var(--purple),var(--violet)) 0 100%/0 1.5px no-repeat;transition:background-size .3s}a.t:hover{background-size:100% 1.5px}
+.glance h3{font-size:26px;margin-bottom:6px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr);gap:16px;padding:9px 0;border-top:1px solid var(--line);font-size:16px}
+.row dt{font-family:"Cormorant Garamond",Georgia,serif;font-size:20px;font-weight:600}.row dd{margin:0;color:var(--muted)}.row ul{margin:0;padding-left:18px}
+.glance .row{grid-template-columns:110px minmax(0,1fr)}.glance dl{margin:0}
+/* honors */
+.hon{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.hgrid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:center}
+.grad{margin:0}
+.grad img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:160px 160px 6px 6px;border:1px solid var(--silver);box-shadow:0 24px 40px -24px rgba(81,69,205,.5)}
+.grad figcaption{font-family:var(--hand);font-size:23px;color:var(--violet);margin-top:8px;text-align:center}
+.frost{margin-bottom:22px}
+.frost h3{font-size:clamp(30px,4vw,48px);color:var(--violet)}.frost span{color:var(--muted)}
+.hl{list-style:none;margin:0;padding:0;font-size:16px}
+.hl li{padding:8px 0;border-top:1px solid var(--line);color:var(--muted);display:grid;grid-template-columns:116px minmax(0,1fr)}.hl b{color:var(--ink);font-weight:600}
+/* notebook */
+.nb{display:grid;grid-template-columns:minmax(0,1fr) 160px;max-width:780px}
+.page{min-height:300px;background:var(--paper);border:1px solid var(--line);border-radius:6px 0 0 6px;padding:34px 40px 34px 56px;background-image:repeating-linear-gradient(transparent 0 35px,rgba(147,129,217,.18) 35px 36px);position:relative}
+.page::before{content:"";position:absolute;left:34px;top:0;bottom:0;width:1.5px;background:rgba(240,150,190,.5)}
+.page h3{font-size:34px;line-height:36px}
+.page ul{list-style:none;margin:0;padding:0}.page li,.page .tx{font-family:var(--hand);font-size:27px;line-height:36px;margin:0}
+.page .dt{font-size:14px;color:var(--muted);line-height:36px}
+.ptabs{display:flex;flex-direction:column;gap:10px;padding-top:26px}
+.ptab{text-align:left;border:1px solid var(--line);border-left:0;border-radius:0 14px 14px 0;padding:10px 14px;font-size:14.5px;background:var(--lav);transition:transform .25s}
+.ptab:nth-child(2n){background:var(--pink)}
+.ptab[aria-selected="true"]{transform:translateX(-10px);font-weight:600;background:var(--paper)}
+:root[data-theme="dark"] .ptab{background:#2b2550}
+/* work sections */
+.lab{background:var(--lav);background-image:linear-gradient(rgba(147,129,217,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(147,129,217,.14) 1px,transparent 1px);background-size:34px 34px}
+:root[data-theme="dark"] .lab{background-color:#201b3d}
+.dig{background:var(--iri);background-size:200% 200%;animation:shimmer 22s ease infinite}
+@keyframes shimmer{50%{background-position:100% 50%}}
+.comm{background:linear-gradient(180deg,var(--bg),var(--pink) 16%,var(--pink) 84%,var(--bg))}
+:root[data-theme="dark"] .comm{background:linear-gradient(180deg,var(--bg),#2a1f3a 16%,#2a1f3a 84%,var(--bg))}
+.tools{margin:0 0 24px;font-family:var(--hand);font-size:25px;line-height:1.3}
+.pg{display:grid;grid-template-columns:240px minmax(0,1fr);gap:44px;align-items:start}
+.pg aside{border-left:2px solid var(--purple);padding-left:20px;color:var(--muted);font-size:15.5px}
+.pg aside h3{font-size:26px;color:var(--ink);margin-bottom:6px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;align-items:start}
+.cs{position:relative;background:color-mix(in srgb,var(--paper) 88%,transparent);border:1px solid var(--line);border-radius:10px;padding:22px 22px 18px;overflow:hidden;transition:transform .3s,box-shadow .3s}
+.cs::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#c4c7d4,#E4DDF8,#F3E0EB,#9381D9)}
+.cs:hover{transform:translateY(-3px);box-shadow:0 18px 30px -22px rgba(81,69,205,.55)}
+.cs.open{grid-column:1/-1;transform:none}
+.cs.hasimg{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
+.cs.hasimg:not(.open) .cphoto{order:-1}
+.cs.hasimg.open{grid-template-columns:minmax(0,1fr) 300px}
+.cmeta{color:var(--muted);font-size:14px;margin:0 0 4px}
+.cs h3{font-size:clamp(25px,2.5vw,30px);margin-bottom:6px}
+.cs .sum{margin:0 0 10px;font-size:16px}
+.more{border:0;background:none;padding:0;color:var(--violet);font-weight:600;border-bottom:1.5px solid var(--purple)}
+.det{display:none;margin-top:16px}.cs.open .det{display:block;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
+.cphoto{margin:0}.cphoto img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:35% 40%;border-radius:6px 54px 6px 54px;border:1px solid var(--silver)}
+.cphoto img.nat{aspect-ratio:auto;height:auto;max-width:230px;border-radius:6px 40px 6px 40px}
+.cphoto figcaption{font-size:13px;color:var(--muted);margin-top:6px}
+.contact{padding:70px 0 60px}
+.contact .big{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(30px,5vw,56px);display:block;margin:8px 0 12px}
+footer{border-top:1px solid var(--line);padding:30px 0 46px;color:var(--muted);font-size:14.5px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:18px;flex-wrap:wrap}
+@media (max-width:1180px){
+ .mbtn{display:block}
+ nav ul{display:none;position:absolute;left:0;right:0;top:64px;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:6px 28px 14px}
+ nav ul.open{display:flex}nav li a{display:block;padding:10px 0;font-size:16px}
+}
+@media (max-width:900px){
+ .wrap{padding:0 20px}
+ nav ul{padding:6px 20px 14px}
+ .hero{grid-template-columns:1fr;min-height:0;gap:26px;padding:26px 0 20px}
+ .orbit{width:100%;max-width:520px}.nl{font-size:14px;width:82px}.nl.r{width:84px}.ann{left:0}
+ .sec{padding:56px 0}
+ .journal,.xgrid,.pg,.hgrid{grid-template-columns:1fr;gap:30px}
+ .sheet{padding:24px 16px 24px 46px;font-size:17px}.sheet::before{left:10px}.sheet::after{left:34px}
+ .pols{grid-template-columns:1fr 1fr;gap:16px;padding-top:12px}.pol:nth-child(n){margin:0}
+ .cs.hasimg,.cs.hasimg.open{grid-template-columns:1fr}
+ .row,.glance .row{grid-template-columns:1fr;gap:2px}
+ .tl li{grid-template-columns:1fr}.yr{padding-top:8px}.ent{padding-top:2px}.ent::before{top:8px}
+ .grad{max-width:280px}
+ .hl li{grid-template-columns:1fr}
+ .nb{grid-template-columns:1fr}.ptabs{flex-direction:row;flex-wrap:wrap;padding:12px 0 0}.ptab{border:1px solid var(--line);border-radius:14px}.ptab[aria-selected="true"]{transform:none}
+ .page{padding:24px 20px 24px 46px;border-radius:6px}.page::before{left:26px}
+}
+@media (max-width:520px){.brand{font-size:19px}.nl{font-size:12.5px;width:70px}.nl.r{width:72px}.ann{font-size:21px}.ann svg{width:40px}.logo{height:34px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.node,.hi{opacity:1;transform:none}.star{opacity:.6}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+<a class="brand" href="#home">Nandin-Erdene Batjargal</a>
+<nav aria-label="Main"><ul id="navlist"></ul></nav>
+<button class="plain" id="theme" aria-label="Switch between light and dark appearance">Dark</button>
+<button class="plain mbtn" id="mbtn" aria-expanded="false" aria-controls="navlist">Menu</button>
+</div></header>
+
+<main id="main">
+<div class="wrap">
+<section id="home" class="hero">
+<div class="blob b1"></div><div class="blob b2"></div>
+<div>
+<img class="logo b" src="logo/jhu-blue.svg" alt="Johns Hopkins University logo"><img class="logo w" src="logo/jhu-white.svg" alt="" aria-hidden="true">
+<span class="hand welcome">Welcome to my journey.</span>
+<h1 class="hi">Hi, I'm Nandin.</h1>
+<p class="tag">From individual care to population health.</p>
+<p class="creds">DDS · MPH Candidate ’27</p>
+<div class="cta"><a class="pill p" href="#research">Explore my work</a><a class="pill" id="cvbtn" href="#experience">View CV</a></div>
+</div>
+<div class="orbit" id="orbit" role="group" aria-label="Eight entry points around my portrait. Each opens a section.">
+<svg viewBox="0 0 100 100" id="osvg" aria-hidden="true"></svg>
+<div class="pt" id="pt"></div>
+<div class="ann hand" aria-hidden="true">always evolving.<svg viewBox="0 0 54 44"><path d="M4 38C20 42 40 32 50 10M50 10l-12 4M50 10l3 12"/></svg></div>
+</div>
+</section>
+</div>
+
+<section id="story" class="sec rv"><div class="wrap">
+<div class="journal">
+<div class="sheet">
+<span class="hand start">Where it all started...</span>
+<h2>My Story</h2>
+<p>My first experience with healthcare was not as a clinician, but as a patient.</p>
+<p>Growing up in Mongolia, I learned early that health can shape the course of a person's life. Those experiences inspired me to pursue dentistry and dedicate myself to caring for others.</p>
+<p>Through my clinical experiences in Mongolia and the United States, I came to realize that treating an individual is only one part of improving health. I wanted to understand the systems, policies, and inequalities that shape people's lives beyond the dental chair.</p>
+<p>That curiosity brought me to Johns Hopkins. As the first in my family to pursue graduate education and study abroad, I carry both a sense of responsibility and a belief in what education can make possible.</p>
+<p>I see public health not as a departure from dentistry, but as an expansion of what it means to care for people.</p>
+<p class="sign">The same purpose, a greater vision.</p>
+</div>
+<div class="pols" id="pols"></div>
+</div>
+</div></section>
+
+<section id="experience" class="sec rv"><div class="wrap">
+<div class="sh"><h2>Experience &amp; Credentials</h2></div>
+<div class="xgrid">
+<ol class="tl" id="timeline"></ol>
+<div class="glance"><h3>Credentials</h3><dl id="glance"></dl><div id="cvwrap"></div></div>
+</div>
+</div></section>
+
+<section id="honors" class="sec hon rv"><div class="wrap">
+<div class="hgrid">
+<figure class="grad" id="gradfig"></figure>
+<div>
+<div class="sh" style="margin-bottom:14px"><h2>Scholarships &amp; Honors</h2></div>
+<div class="frost"><h3>Wade Hampton Frost MPH Scholarship</h3><span>2026, Johns Hopkins Bloomberg School of Public Health</span></div>
+<ul class="hl" id="hl"></ul>
+</div>
+</div>
+</div></section>
+
+<section id="notebook" class="sec rv"><div class="wrap">
+<div class="sh"><h2>Personal Notebook</h2></div>
+<div class="nb"><div class="page" id="page" role="tabpanel" tabindex="0"></div><div class="ptabs" id="ptabs" role="tablist" aria-label="Notebook pages"></div></div>
+</div></section>
+
+<section id="research" class="sec lab rv"><div class="wrap">
+<div class="sh"><h2>Research</h2><p id="rintro"></p></div>
+<p class="tools" id="tools"></p>
+<div class="cards" id="cs-research"></div>
+</div></section>
+
+<section id="digital" class="sec dig rv"><div class="wrap">
+<div class="sh"><h2>Digital Health &amp; Innovation</h2><p id="dintro"></p></div>
+<div class="cards" id="cs-digital"></div>
+</div></section>
+
+<section id="policy" class="sec rv"><div class="wrap">
+<div class="sh"><h2>Health Systems &amp; Policy</h2></div>
+<div class="pg">
+<aside><h3>MPH concentration</h3><span id="pintro"></span></aside>
+<div class="cards" id="cs-policy"></div>
+</div>
+</div></section>
+
+<section id="community" class="sec comm rv"><div class="wrap">
+<div class="sh"><h2>Leadership &amp; Community</h2><p id="cintro"></p><span class="hand">people first.</span></div>
+<div class="cards" id="cs-community"></div>
+</div></section>
+
+<section id="contact" class="rv"><div class="wrap"><hr class="rule"><div class="contact"><span class="hand">let’s talk.</span><div id="cbody"></div></div></div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Nandin-Erdene Batjargal</span>
+<svg width="220" height="18" viewBox="0 0 220 18" aria-hidden="true"><defs><pattern id="mg" width="22" height="18" patternUnits="userSpaceOnUse"><path d="M2 16V2H18V12H8V7H13" fill="none" stroke="#9381D9" stroke-width="1.3"/></pattern></defs><rect width="220" height="18" fill="url(#mg)" opacity=".7"/></svg></div></footer>
+
+<script>
+/* =====================================================================
+   CONTENT: the only part you need to edit.
+   - A link left as "" stays hidden. A card with no "img" shows no photo.
+   - Photos and documents live next to this page, e.g. "photos/x.jpg".
+   ===================================================================== */
+var SITE = {
+  portrait: "photos/portrait.jpg",
+  cv: "cv/CV.pdf",                          // your CV. To update it, replace the file cv/CV.pdf (keep the same name)
+  linkedin: "https://www.linkedin.com/in/nandinbat/", github: "", email: "nbatjar1@jh.edu"
+};
+var STORY_PHOTOS = [
+  {src:"photos/diploma.jpg", alt:"Nandin-Erdene in a white coat holding her diploma on a balcony decorated with green balloons", caption:"In the white coat"},
+  {src:"photos/hopkins.jpg", alt:"Nandin-Erdene wearing a Johns Hopkins lanyard", caption:"Now at Johns Hopkins"}
+];
+var GRAD = {src:"photos/graduation.jpg", alt:"Nandin-Erdene holding her bachelor's diploma", caption:"Graduation day"};
+/* Entry points on the orbits (same order as the website). o = orbit (0-2), t = position (degrees), d = label side. */
+var ORBITS = [{rx:46,ry:19,rot:-28},{rx:42,ry:27,rot:32},{rx:47,ry:36,rot:78}];
+var NODES = [
+ {id:"story", label:"My Story", o:0, t:150, d:"u", blurb:"Where it all started."},
+ {id:"experience", label:"Experience & Credentials", o:2, t:215, d:"r", blurb:"Timeline and credentials."},
+ {id:"honors", label:"Scholarships & Honors", o:2, t:140, d:"d", blurb:"Scholarships and honors."},
+ {id:"notebook", label:"Personal Notebook", o:2, t:250, d:"d", blurb:"What I am curious about."},
+ {id:"research", label:"Research", o:1, t:235, d:"u", blurb:"Tuberculosis research and data tools."},
+ {id:"digital", label:"Digital Health & Innovation", o:1, t:75, d:"d", blurb:"Oral Health Passport and medical–dental integration."},
+ {id:"policy", label:"Health Systems & Policy", o:0, t:60, d:"d", blurb:"Policy analysis and program planning."},
+ {id:"community", label:"Leadership & Community", o:2, t:330, d:"d", blurb:"Outreach, Digital Health Society, Youth for Regional Peace."}
+];
+var COPY = {research:"Interests: health systems, digital health, infectious disease prevention, health equity.", digital:"Global Digital Health certificate in progress.", policy:"Health Systems and Policy, with coursework in health policy and program planning.", community:"Outreach, education and leading teams."};
+var TOOLS = "REDCap, R/RStudio (introductory), Excel";
+/* Project cards. Empty fields are hidden. Fields: background, role, objectives, methods,
+   contributions, deliverables, outcomes, lessons, links.
+   To add a document, slide deck or data visualization to a card, add:
+   links:[["Policy memo (PDF)","files/memo.pdf"]]   and/or   img:"photos/figure.jpg", alt:"...", caption:"..." */
+var PROJECTS = [
+ {sec:"research", title:"Zero TB in Kids, Mongolia", when:"Ongoing, since November 2026", summary:"Research team involvement at Johns Hopkins.",
+  role:"Research team member.", contributions:"Learning the study materials, tuberculosis literature and REDCap codebooks, reports and exports.",
+  methods:"REDCap; R/RStudio (introductory); human subjects research training (CITI)."},
+ {sec:"digital", title:"Oral Health Passport", when:"2026, concept stage", summary:"A proposed patient-centered oral health record.",
+  background:"An oral health record with an interactive dental map, referral tracking and patient-friendly summaries.",
+  role:"Independent project.", methods:"Synthetic data only. No autonomous diagnoses."},
+ {sec:"digital", title:"Medical–Dental Integration", when:"2026, research interest", summary:"How oral and medical care can coordinate around the patient.",
+  background:"In dental practice I taught patients how oral conditions relate to overall wellness.",
+  objectives:"Interoperability, patient-centered referrals and care coordination."},
+ {sec:"policy", title:"Extreme Risk Protection Orders", when:"2026, Johns Hopkins coursework", summary:"A policy memo on proposed legislation.",
+  role:"Author.", methods:"Legislation, public health evidence and stakeholder perspectives.", deliverables:"Policy memorandum."},
+ {sec:"policy", title:"Hypertension Medication Adherence", when:"2026, group project", summary:"Program planning for older adults in Baltimore City.",
+  background:"Self-efficacy and medication adherence among older Black adults.", role:"Group member.", contributions:"Program planning exercise."},
+ {sec:"community", title:"Rural Dental Outreach", when:"December 2022 to July 2023", summary:"Free dental care and education for children in rural communities.",
+  img:"photos/outreach.jpg", alt:"Nandin-Erdene in a National Dental Health and Education Foundation vest holding a decorated sign", caption:"National Dental Health and Education Foundation",
+  role:"Volunteer dentist and outreach educator.",
+  contributions:["Mobile outreach delivering free dental services to children from low-income families.","Oral-health education for children and parents."]},
+ {sec:"community", title:"Youth for Regional Peace", when:"January 2021 to July 2023", summary:"Led a youth leadership program.",
+  img:"photos/y4rp.jpg", natural:true, alt:"Nandin-Erdene in a Youth Social Entrepreneur Annual Competition shirt, seen from behind, facing a screen that reads Y4RP, Youth for Regional Peace, International Project", caption:"Youth for Regional Peace — Youth Social Entrepreneur Annual Competition",
+  role:"Project manager.",
+  contributions:["Coordinated timelines, training and experts.","Led coordinators and volunteers across Southeast Asia.","Organized a nationwide youth competition."]},
+ {sec:"community", title:"Digital Health Society", when:"Ongoing, since October 2026", summary:"Director of MPH Membership at Johns Hopkins.",
+  role:"Director of MPH Membership.", contributions:"Supporting MPH students’ engagement in digital health learning and networking."},
+ {sec:"community", title:"Tuberculosis Prevention and Communication", when:"2026, Johns Hopkins coursework", summary:"A lightning talk on prevention and early detection.",
+  deliverables:"Lightning talk and elevator pitch."}
+];
+var FIELDS = [["background","Background"],["role","My role"],["objectives","Objectives"],["methods","Methods and tools"],["contributions","Contributions"],["deliverables","Deliverables"],["outcomes","Outcomes"],["lessons","Lessons learned"]];
+/* Timeline. go = a project title or a section id that the milestone opens. */
+var TIMELINE = [
+ {d:"2017–2023", t:"Doctor of Dental Surgery, MNUMS", go:"story"},
+ {d:"2021–2023", t:"Project Manager, Youth for Regional Peace", go:"Youth for Regional Peace"},
+ {d:"2022–2023", t:"Community Oral Health Outreach", go:"Rural Dental Outreach"},
+ {d:"2024–2025", t:"U.S. Clinical Experience", go:""},
+ {d:"2026–2027", s:"expected", t:"MPH, Johns Hopkins", go:"policy"},
+ {d:"October 2026–Present", t:"Digital Health Society", go:"Digital Health Society"},
+ {d:"November 2026–Present", t:"Zero TB in Kids, Mongolia", go:"Zero TB in Kids, Mongolia"}
+];
+var GLANCE = [["Licensure","Dental Practitioner License, Mongolia (2023–2028)"],["Training","Human Subjects Research (CITI), HIPAA, Dental Radiation Safety"],["Skills","REDCap, R/RStudio (introductory), Excel, Dentrix"],["Languages","Mongolian (native), English (C1)"]];
+var HONORS = [["2023","National Periodontology and Endodontics Olympiad, first place (team)"],["2022","Golomt Bank Top 100 Student Scholarship"],["2020, 2021","Dr. Ji Hae-un Taek Scholarship"],["2018 & 2019","Dean’s Scholarship, Mongolian National University of Medical Sciences (MNUMS)"],["2018","National Anatomy Olympiad, third place"]];
+/* Personal Notebook. Each entry becomes a tab. Add a list page or a dated note:
+   {tab:"Curious about", list:["...","..."]}
+   {tab:"Reading", date:"December 2026", text:"Your note here."}  */
+var NOTEBOOK = [
+ {tab:"Curious about", list:["health systems","digital health","medical–dental integration","infectious disease prevention","health equity"]},
+ {tab:"Learning now", list:["R and RStudio","REDCap","Global Digital Health","Program planning"]}
+];
+/* ===================== END OF CONTENT ===================== */
+
+function $(i){return document.getElementById(i)}
+function el(t,c,h){var e=document.createElement(t);if(c)e.className=c;if(h!==undefined)e.innerHTML=h;return e}
+function list(v){return Array.isArray(v)?'<ul>'+v.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul>':v}
+var RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+/* nav */
+[["story","Story"],["experience","Experience"],["honors","Honors"],["notebook","Notebook"],["research","Research"],["digital","Digital"],["policy","Policy"],["community","Community"],["contact","Contact"]].forEach(function(n){$("navlist").appendChild(el("li","",'<a href="#'+n[0]+'">'+n[1]+'</a>'))});
+$("mbtn").onclick=function(){var o=$("navlist").classList.toggle("open");this.setAttribute("aria-expanded",o)};
+$("navlist").onclick=function(e){if(e.target.tagName==="A"){$("navlist").classList.remove("open");$("mbtn").setAttribute("aria-expanded","false")}};
+if(SITE.cv){$("cvbtn").href=SITE.cv;$("cvbtn").target="_blank";$("cvbtn").rel="noopener"}
+if(SITE.portrait){var pim=el("img");pim.src=SITE.portrait;pim.alt="Portrait of Nandin-Erdene Batjargal";pim.onerror=function(){pim.remove();$("pt").textContent="NB";$("pt").style.cssText+="display:grid;place-items:center;font-family:Cormorant Garamond,serif;font-size:56px;color:#5145CD"};$("pt").appendChild(pim)}
+$("rintro").textContent=COPY.research;$("dintro").textContent=COPY.digital;$("pintro").textContent=COPY.policy;$("cintro").textContent=COPY.community;
+$("tools").textContent="tools I’m learning: "+TOOLS;
+
+/* orbits */
+var svg=$("osvg"),orb=$("orbit");
+function onE(o,t){var a=t*Math.PI/180,p=o.rot*Math.PI/180,xr=o.rx*Math.cos(a),yr=o.ry*Math.sin(a);return [50+xr*Math.cos(p)-yr*Math.sin(p),50+xr*Math.sin(p)+yr*Math.cos(p)]}
+var sv="";
+ORBITS.forEach(function(o,i){sv+='<ellipse class="oe" id="oe'+i+'" cx="50" cy="50" rx="'+o.rx+'" ry="'+o.ry+'" transform="rotate('+o.rot+' 50 50)"/>';
+ if(!RM){var d='M'+(50-o.rx)+' 50a'+o.rx+' '+o.ry+' 0 1 0 '+(2*o.rx)+' 0a'+o.rx+' '+o.ry+' 0 1 0 '+(-2*o.rx)+' 0';
+ sv+='<g transform="rotate('+o.rot+' 50 50)"><circle class="sat" r="'+(.9+i*.2)+'"><animateMotion dur="'+(38+i*14)+'s" repeatCount="indefinite" path="'+d+'"/></circle><circle class="sat" r=".7"><animateMotion dur="'+(38+i*14)+'s" begin="-'+(18+i*7)+'s" repeatCount="indefinite" path="'+d+'"/></circle></g>'}});
+svg.innerHTML=sv;
+[[10,12,9,0,6,"#9381D9"],[30,33,6,-2,7,"#c4c7d4"],[89,10,8,-3,5.5,"#e9a9c9"],[95,40,6,-1,8,"#9381D9"],[5,62,7,-4,6.5,"#e9a9c9"],[91,66,9,-2,7.5,"#c4c7d4"],[58,95,7,-5,6,"#9381D9"],[28,93,6,-1,8,"#e9a9c9"],[72,41,5,-3,9,"#c4c7d4"],[51,3,7,-2,6,"#9381D9"]].forEach(function(s){
+ var e=el("span","star",'<svg viewBox="0 0 10 10"><path d="M5 0l1.2 3.8L10 5 6.2 6.2 5 10 3.8 6.2 0 5l3.8-1.2z"/></svg>');
+ e.style.cssText="left:"+s[0]+"%;top:"+s[1]+"%;--s:"+s[2]+"px;--l:"+s[3]+"s;--d:"+s[4]+"s;--c:"+s[5];e.setAttribute("aria-hidden","true");orb.appendChild(e)});
+NODES.forEach(function(n,i){
+ var p=onE(ORBITS[n.o],n.t);
+ var a=el("a","node",'<span class="nl '+n.d+'">'+n.label+'</span>');
+ a.href="#"+n.id;a.style.left=p[0]+"%";a.style.top=p[1]+"%";a.style.animationDelay=(.5+i*.12)+"s";
+ a.setAttribute("aria-label",n.label+". "+n.blurb);
+ function on(){$("oe"+n.o).classList.add("on")}
+ function off(){$("oe"+n.o).classList.remove("on")}
+ a.onmouseenter=a.onfocus=on;a.onmouseleave=a.onblur=off;orb.appendChild(a)});
+
+/* photos */
+STORY_PHOTOS.forEach(function(p){var f=el("figure","pol");var im=el("img");im.src=p.src;im.alt=p.alt;im.onerror=function(){f.remove()};f.appendChild(im);f.appendChild(el("figcaption","",p.caption));$("pols").appendChild(f)});
+(function(){var f=$("gradfig"),im=el("img");im.src=GRAD.src;im.alt=GRAD.alt;im.onerror=function(){f.remove();document.querySelector(".hgrid").style.gridTemplateColumns="1fr"};f.appendChild(im);f.appendChild(el("figcaption","",GRAD.caption))})();
+
+/* project cards */
+var CSN=0;
+function caseStudy(p){
+ var art=el("article","cs"+(p.img?" hasimg":""));art.id="cs-"+CSN;p._id=art.id;var id="det-"+CSN;CSN++;
+ var main=el("div","",'<p class="cmeta">'+p.when+'</p><h3>'+p.title+'</h3><p class="sum">'+p.summary+'</p>');
+ var btn=el("button","more","Read more");btn.setAttribute("aria-expanded","false");btn.setAttribute("aria-controls",id);
+ var d=el("div","det");d.id=id;var dl=el("dl");dl.style.margin=0;
+ FIELDS.forEach(function(f){if(p[f[0]]&&p[f[0]].length)dl.appendChild(el("div","row","<dt>"+f[1]+"</dt><dd>"+list(p[f[0]])+"</dd>"))});
+ if(p.links&&p.links.length)dl.appendChild(el("div","row","<dt>Documents and links</dt><dd>"+p.links.map(function(l){return '<a href="'+l[1]+'">'+l[0]+'</a>'}).join("<br>")+"</dd>"));
+ d.appendChild(dl);
+ btn.onclick=function(){var o=art.classList.toggle("open");btn.setAttribute("aria-expanded",o);btn.textContent=o?"Show less":"Read more"};
+ main.appendChild(btn);main.appendChild(d);art.appendChild(main);
+ if(p.img){var f=el("figure","cphoto");var im=el("img");im.src=p.img;im.alt=p.alt||p.title;if(p.natural)im.className="nat";im.onerror=function(){f.remove();art.classList.remove("hasimg")};f.appendChild(im);if(p.caption)f.appendChild(el("figcaption","",p.caption));art.appendChild(f)}
+ return art}
+PROJECTS.forEach(function(p){$("cs-"+p.sec).appendChild(caseStudy(p))});
+function openCase(p){var a=$(p._id);if(!a.classList.contains("open"))a.querySelector(".more").click();setTimeout(function(){a.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"});a.querySelector(".more").focus({preventScroll:true})},60)}
+
+/* timeline, credentials, honors */
+TIMELINE.forEach(function(e){
+ var proj=PROJECTS.filter(function(p){return p.title===e.go})[0];
+ var li=el("li","",'<div class="yr">'+e.d+(e.s?'<small>'+e.s+'</small>':'')+'</div><div class="ent"></div>');
+ var box=li.querySelector(".ent");
+ if(proj){var a=el("a","t",e.t);a.href="#"+proj._id;a.onclick=function(ev){ev.preventDefault();openCase(proj)};box.appendChild(a)}
+ else if(e.go){var a2=el("a","t",e.t);a2.href="#"+e.go;box.appendChild(a2)}
+ else box.appendChild(el("span","t",e.t));
+ $("timeline").appendChild(li)});
+GLANCE.forEach(function(g){$("glance").appendChild(el("div","row","<dt>"+g[0]+"</dt><dd>"+g[1]+"</dd>"))});
+if(SITE.cv)$("cvwrap").innerHTML='<p style="margin-top:14px"><a href="'+SITE.cv+'" target="_blank" rel="noopener">Open my CV (PDF)</a></p>';
+HONORS.forEach(function(h){$("hl").appendChild(el("li","","<b>"+h[0]+"</b><span>"+h[1]+"</span>"))});
+
+/* notebook */
+var pt=$("ptabs");
+NOTEBOOK.forEach(function(n,i){var b=el("button","ptab",n.tab);b.setAttribute("role","tab");b.id="pt-"+i;b.onclick=function(){selPage(n,b)};pt.appendChild(b);if(i===0)selPage(n,b)});
+function selPage(n,b){[].forEach.call(pt.children,function(x){x.setAttribute("aria-selected",x===b)});
+ var h="<h3>"+n.tab+"</h3>";if(n.date)h+='<div class="dt">'+n.date+"</div>";
+ if(n.list)h+="<ul>"+n.list.map(function(x){return "<li>"+x+"</li>"}).join("")+"</ul>";
+ if(n.text)h+='<p class="tx">'+n.text+"</p>";
+ $("page").innerHTML=h;$("page").setAttribute("aria-labelledby",b.id)}
+
+/* contact */
+var cb=$("cbody");
+if(SITE.email)cb.innerHTML+='<a class="big" href="mailto:'+SITE.email+'">'+SITE.email+'</a>';
+var cl=el("div","hlinks");
+if(SITE.linkedin)cl.innerHTML+='<a href="'+SITE.linkedin+'">LinkedIn</a>';
+if(SITE.github)cl.innerHTML+='<a href="'+SITE.github+'">GitHub</a>';
+cb.appendChild(cl);
+
+/* theme + reveal */
+var root=document.documentElement,tb=$("theme");
+tb.onclick=function(){var d=root.dataset.theme==="dark";if(d)delete root.dataset.theme;else root.dataset.theme="dark";tb.textContent=d?"Dark":"Light"};
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("show");io.unobserve(e.target)}})},{threshold:.04});
+document.querySelectorAll(".rv").forEach(function(n){io.observe(n)});
+</script>
+</body>
+</html>
