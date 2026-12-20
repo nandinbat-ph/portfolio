@@ -6,9 +6,9 @@
 <title>Nandin-Erdene Batjargal | Personal portfolio </title>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Lora:wght@400&family=Manrope:wght@400;500;600&family=Caveat:wght@500&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#FAF9FD;--lav:#E4DDF8;--pink:#F3E0EB;--purple:#9381D9;--violet:#5145CD;--ink:#252337;--muted:#615d78;--silver:#c4c7d4;--paper:#fffefe;--line:rgba(37,35,55,.14);
---iri:linear-gradient(115deg,#E4DDF8 0%,#F3E0EB 38%,#DCEBF6 68%,#E4DDF8 100%);--hand:"Caveat","Segoe Script",cursive;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-:root[data-theme="dark"]{--bg:#17142a;--lav:#2b2550;--pink:#3a2542;--purple:#b3a5f0;--violet:#a9a0ff;--ink:#efecfa;--muted:#b3aed0;--silver:#6b6985;--paper:#1f1b38;--line:rgba(239,236,250,.16);--iri:linear-gradient(115deg,#2b2550,#3a2542 40%,#233350 70%,#2b2550);color-scheme:dark}
+:root{--bg:#F8F7F4;--lav:#E7EBF0;--pink:#EFEBE4;--purple:#5B7A9D;--violet:#1F3A60;--ink:#1E2430;--muted:#5B6270;--silver:#C5C9D0;--paper:#FFFFFF;--line:rgba(30,36,48,.14);
+--iri:linear-gradient(115deg,#E7EBF0 0%,#EFEBE4 38%,#E3E9EE 68%,#E7EBF0 100%);--hand:"Caveat","Segoe Script",cursive;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-theme="dark"]{--bg:#12161D;--lav:#1E2733;--pink:#2A2722;--purple:#8FA9C9;--violet:#A9C3E3;--ink:#ECEEF1;--muted:#A9B0BB;--silver:#5E6672;--paper:#181D26;--line:rgba(236,238,241,.16);--iri:linear-gradient(115deg,#1E2733,#2A2722 40%,#1D2A38 70%,#1E2733);color-scheme:dark}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:calc(env(safe-area-inset-top,0px) + 76px)}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.6 "Manrope","Inter",system-ui,sans-serif;overflow-x:hidden;-webkit-text-size-adjust:100%}
@@ -30,8 +30,9 @@ nav a:hover{background-size:100% 1.5px}
 /* hero: fits one desktop screen */
 .hero{position:relative;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:20px;align-items:center;min-height:calc(100svh - 64px);padding:20px 0}
 .blob{position:absolute;border-radius:50%;filter:blur(60px);opacity:.7;pointer-events:none;z-index:-1}
-.b1{width:420px;height:420px;background:#E4DDF8;right:-40px;top:20px}.b2{width:300px;height:300px;background:#F3E0EB;left:30%;bottom:-40px}
-:root[data-theme="dark"] .blob{opacity:.3}
+.b1{width:420px;height:420px;background:#E7EBF0;right:-40px;top:20px}.b2{width:300px;height:300px;background:#EFEBE4;left:30%;bottom:-40px}
+:root[data-theme="dark"] .blob{opacity:.08}
+:root[data-theme="dark"] .pill.p{color:#12161D}
 .logo{display:block;height:40px;width:auto;margin:0 0 22px}
 .logo.w{display:none}
 :root[data-theme="dark"] .logo.b{display:none}:root[data-theme="dark"] .logo.w{display:block}
@@ -48,20 +49,20 @@ nav a:hover{background-size:100% 1.5px}
 .hlinks{display:flex;flex-wrap:wrap;gap:6px 24px}.hlinks a{font-weight:500;font-size:15.5px}
 .ann{position:absolute;left:-2%;top:41%;transform:rotate(-5deg);display:flex;align-items:flex-start;gap:4px;z-index:2}
 .ann svg{width:54px;height:44px;stroke:var(--violet);fill:none;stroke-width:1.5;stroke-linecap:round;margin-top:8px}
-.star{position:absolute;width:var(--s,10px);height:var(--s,10px);color:var(--c,#9381D9);opacity:.2;filter:drop-shadow(0 0 3px currentColor);animation:twinkle var(--d,6s) ease-in-out infinite;animation-delay:var(--l,0s);pointer-events:none}
+.star{position:absolute;width:var(--s,10px);height:var(--s,10px);color:var(--c,#5B7A9D);opacity:.2;filter:drop-shadow(0 0 3px currentColor);animation:twinkle var(--d,6s) ease-in-out infinite;animation-delay:var(--l,0s);pointer-events:none}
 .star svg{display:block;width:100%;height:100%;fill:currentColor}
 @keyframes twinkle{0%,100%{opacity:.2;transform:scale(.7) translate(0,0)}50%{opacity:.95;transform:scale(1.15) translate(5px,-7px)}}
 .orbit{position:relative;width:min(100%,calc(100svh - 64px - 56px));max-width:640px;aspect-ratio:1;margin:0 auto}
 .orbit>svg{position:absolute;inset:0;width:100%;height:100%;overflow:visible}
 .oe{fill:none;stroke:var(--silver);stroke-width:.3;transition:stroke .3s,stroke-width .3s}.oe.on{stroke:var(--violet);stroke-width:.55}
-.sat{fill:#9381D9;filter:drop-shadow(0 0 1.2px #9381D9) drop-shadow(0 0 3px rgba(147,129,217,.9))}
-.pt{position:absolute;left:50%;top:50%;width:34%;aspect-ratio:4/5;transform:translate(-50%,-50%);border-radius:50% 50% 46% 46%/42% 42% 58% 58%;overflow:hidden;background:var(--iri);border:1px solid var(--silver);box-shadow:0 20px 40px -20px rgba(81,69,205,.5)}
-.pt img{width:100%;height:100%;object-fit:cover;object-position:53% 36%;display:block}
+.sat{fill:#5B7A9D;filter:drop-shadow(0 0 1.2px #5B7A9D) drop-shadow(0 0 3px rgba(91,122,157,.9))}
+.pt{position:absolute;left:50%;top:50%;width:34%;aspect-ratio:4/5;transform:translate(-50%,-50%);border-radius:50% 50% 46% 46%/42% 42% 58% 58%;overflow:hidden;background:var(--iri);border:1px solid var(--silver);box-shadow:0 20px 40px -20px rgba(31,58,96,.5)}
+.pt img{width:100%;height:100%;object-fit:cover;object-position:50% 22%;display:block}
 .node{position:absolute;transform:translate(-50%,-50%);text-decoration:none;color:var(--ink);opacity:0;animation:fin .7s ease forwards}
 .node::before{content:"";display:block;width:13px;height:13px;border-radius:50%;background:var(--bg);border:2px solid var(--violet);margin:0 auto;transition:transform .3s,background .3s;animation:glow 3.4s ease-in-out infinite}
-@keyframes glow{0%,100%{box-shadow:0 0 6px rgba(147,129,217,.55)}50%{box-shadow:0 0 14px 3px rgba(147,129,217,.9)}}
+@keyframes glow{0%,100%{box-shadow:0 0 6px rgba(91,122,157,.55)}50%{box-shadow:0 0 14px 3px rgba(91,122,157,.9)}}
 .node::after{content:"";position:absolute;inset:-16px}
-.node:hover::before,.node:focus-visible::before{background:var(--violet);transform:scale(1.35);animation:none;box-shadow:0 0 0 6px rgba(147,129,217,.28)}
+.node:hover::before,.node:focus-visible::before{background:var(--violet);transform:scale(1.35);animation:none;box-shadow:0 0 0 6px rgba(91,122,157,.28)}
 .nl{position:absolute;width:96px;font-family:"Cormorant Garamond",Georgia,serif;font-size:16.5px;font-weight:600;line-height:1.1;text-align:center;pointer-events:none}
 .nl.d{top:20px;left:50%;transform:translateX(-50%)}
 .nl.u{bottom:20px;left:50%;transform:translateX(-50%)}
@@ -76,18 +77,18 @@ nav a:hover{background-size:100% 1.5px}
 .rv{opacity:0;transform:translateY(14px);transition:opacity .8s,transform .8s}.rv.show{opacity:1;transform:none}
 /* story: journal entry */
 .journal{display:grid;grid-template-columns:minmax(0,1fr) 270px;gap:44px;align-items:start;max-width:1020px;margin:0 auto}
-.sheet{position:relative;z-index:1;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:30px 40px 30px 84px;font-family:"Lora",Georgia,serif;font-weight:400;font-size:17.5px;line-height:30px;background-image:repeating-linear-gradient(transparent 0 29px,rgba(147,129,217,.09) 29px 30px);box-shadow:0 30px 60px -40px rgba(81,69,205,.3)}
+.sheet{position:relative;z-index:1;background:var(--paper);border:1px solid var(--line);border-radius:6px;padding:30px 40px 30px 84px;font-family:"Lora",Georgia,serif;font-weight:400;font-size:17.5px;line-height:30px;background-image:repeating-linear-gradient(transparent 0 29px,rgba(91,122,157,.09) 29px 30px);box-shadow:0 30px 60px -40px rgba(31,58,96,.3)}
 .sheet::before{content:"";position:absolute;left:28px;top:30px;bottom:30px;width:14px;background:radial-gradient(circle at 7px 7px,var(--bg) 0 5px,var(--silver) 5.5px 7px,transparent 7.5px) 0 0/14px 60px repeat-y}
-.sheet::after{content:"";position:absolute;left:58px;top:0;bottom:0;width:1.5px;background:rgba(240,150,190,.4)}
+.sheet::after{content:"";position:absolute;left:58px;top:0;bottom:0;width:1.5px;background:rgba(185,168,138,.4)}
 .sheet .start{display:block;font-size:23px;line-height:30px;transform:rotate(-1.2deg);transform-origin:left;margin:0}
 .sheet h2{font-size:clamp(30px,3.4vw,38px);line-height:60px;margin:0;color:var(--ink)}
 .sheet p{margin:0 0 30px}
 .sheet p.sign{font-family:var(--hand);font-size:24px;line-height:30px;color:var(--violet);margin:0;transform:rotate(-1deg);transform-origin:left}
 .pols{display:grid;gap:30px;padding-top:6px}
-.pol{margin:0;background:var(--paper);padding:9px 9px 6px;border:1px solid var(--line);box-shadow:0 14px 26px -18px rgba(37,35,55,.45);position:relative}
+.pol{margin:0;background:var(--paper);padding:9px 9px 6px;border:1px solid var(--line);box-shadow:0 14px 26px -18px rgba(30,36,48,.45);position:relative}
 .pol:nth-child(1){transform:rotate(-2deg)}
 .pol:nth-child(2){transform:rotate(1.6deg);margin-left:14px}
-.pol::before{content:"";position:absolute;left:50%;top:-8px;width:44px;height:14px;transform:translateX(-50%);background:linear-gradient(90deg,#dfe2ec,#f4f5fa,#dfe2ec);opacity:.9}
+.pol::before{content:"";position:absolute;left:50%;top:-8px;width:44px;height:14px;transform:translateX(-50%);background:linear-gradient(90deg,#E2E4E8,#F5F5F3,#E2E4E8);opacity:.9}
 .pol img{display:block;width:100%;aspect-ratio:1/1;object-fit:cover;object-position:50% 20%}
 .pol:nth-child(1) img{aspect-ratio:4/5;object-position:47% 50%}
 .pol figcaption{font-family:var(--hand);font-size:19px;color:var(--ink);text-align:center;line-height:1.2;padding-top:4px}
@@ -98,7 +99,7 @@ nav a:hover{background-size:100% 1.5px}
 .yr{font-family:"Cormorant Garamond",Georgia,serif;font-size:19px;color:var(--violet);font-weight:600;padding-top:10px;line-height:1.2}
 .yr small{display:block;font-family:"Manrope",sans-serif;font-size:12.5px;font-weight:500;color:var(--muted)}
 .ent{position:relative;border-left:1px solid var(--silver);padding:6px 0 10px 24px}
-.ent::before{content:"";position:absolute;left:-5px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--violet);box-shadow:0 0 6px rgba(147,129,217,.5);transition:background .25s,transform .25s}
+.ent::before{content:"";position:absolute;left:-5px;top:17px;width:9px;height:9px;border-radius:50%;background:var(--bg);border:1.5px solid var(--violet);box-shadow:0 0 6px rgba(91,122,157,.5);transition:background .25s,transform .25s}
 .ent:hover::before,.ent:focus-within::before{background:var(--violet);transform:scale(1.3)}
 .ent .t{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(21px,2.2vw,25px);font-weight:600;line-height:1.15;color:var(--ink);text-decoration:none}
 a.t{background:linear-gradient(90deg,var(--purple),var(--violet)) 0 100%/0 1.5px no-repeat;transition:background-size .3s}a.t:hover{background-size:100% 1.5px}
@@ -110,7 +111,7 @@ a.t{background:linear-gradient(90deg,var(--purple),var(--violet)) 0 100%/0 1.5px
 .hon{background:var(--paper);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
 .hgrid{display:grid;grid-template-columns:300px minmax(0,1fr);gap:56px;align-items:center}
 .grad{margin:0}
-.grad img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:160px 160px 6px 6px;border:1px solid var(--silver);box-shadow:0 24px 40px -24px rgba(81,69,205,.5)}
+.grad img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 25%;border-radius:160px 160px 6px 6px;border:1px solid var(--silver);box-shadow:0 24px 40px -24px rgba(31,58,96,.5)}
 .grad figcaption{font-family:var(--hand);font-size:23px;color:var(--violet);margin-top:8px;text-align:center}
 .frost{margin-bottom:22px}
 .frost h3{font-size:clamp(30px,4vw,48px);color:var(--violet)}.frost span{color:var(--muted)}
@@ -118,8 +119,8 @@ a.t{background:linear-gradient(90deg,var(--purple),var(--violet)) 0 100%/0 1.5px
 .hl li{padding:8px 0;border-top:1px solid var(--line);color:var(--muted);display:grid;grid-template-columns:116px minmax(0,1fr)}.hl b{color:var(--ink);font-weight:600}
 /* notebook */
 .nb{display:grid;grid-template-columns:minmax(0,1fr) 160px;max-width:780px}
-.page{min-height:300px;background:var(--paper);border:1px solid var(--line);border-radius:6px 0 0 6px;padding:34px 40px 34px 56px;background-image:repeating-linear-gradient(transparent 0 35px,rgba(147,129,217,.18) 35px 36px);position:relative}
-.page::before{content:"";position:absolute;left:34px;top:0;bottom:0;width:1.5px;background:rgba(240,150,190,.5)}
+.page{min-height:300px;background:var(--paper);border:1px solid var(--line);border-radius:6px 0 0 6px;padding:34px 40px 34px 56px;background-image:repeating-linear-gradient(transparent 0 35px,rgba(91,122,157,.18) 35px 36px);position:relative}
+.page::before{content:"";position:absolute;left:34px;top:0;bottom:0;width:1.5px;background:rgba(185,168,138,.5)}
 .page h3{font-size:34px;line-height:36px}
 .page ul{list-style:none;margin:0;padding:0}.page li,.page .tx{font-family:var(--hand);font-size:27px;line-height:36px;margin:0}
 .page .dt{font-size:14px;color:var(--muted);line-height:36px}
@@ -127,22 +128,22 @@ a.t{background:linear-gradient(90deg,var(--purple),var(--violet)) 0 100%/0 1.5px
 .ptab{text-align:left;border:1px solid var(--line);border-left:0;border-radius:0 14px 14px 0;padding:10px 14px;font-size:14.5px;background:var(--lav);transition:transform .25s}
 .ptab:nth-child(2n){background:var(--pink)}
 .ptab[aria-selected="true"]{transform:translateX(-10px);font-weight:600;background:var(--paper)}
-:root[data-theme="dark"] .ptab{background:#2b2550}
+:root[data-theme="dark"] .ptab{background:#1E2733}
 /* work sections */
-.lab{background:var(--lav);background-image:linear-gradient(rgba(147,129,217,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(147,129,217,.14) 1px,transparent 1px);background-size:34px 34px}
-:root[data-theme="dark"] .lab{background-color:#201b3d}
+.lab{background:var(--lav);background-image:linear-gradient(rgba(91,122,157,.14) 1px,transparent 1px),linear-gradient(90deg,rgba(91,122,157,.14) 1px,transparent 1px);background-size:34px 34px}
+:root[data-theme="dark"] .lab{background-color:#1A222D}
 .dig{background:var(--iri);background-size:200% 200%;animation:shimmer 22s ease infinite}
 @keyframes shimmer{50%{background-position:100% 50%}}
 .comm{background:linear-gradient(180deg,var(--bg),var(--pink) 16%,var(--pink) 84%,var(--bg))}
-:root[data-theme="dark"] .comm{background:linear-gradient(180deg,var(--bg),#2a1f3a 16%,#2a1f3a 84%,var(--bg))}
+:root[data-theme="dark"] .comm{background:linear-gradient(180deg,var(--bg),#1F2630 16%,#1F2630 84%,var(--bg))}
 .tools{margin:0 0 24px;font-family:var(--hand);font-size:25px;line-height:1.3}
 .pg{display:grid;grid-template-columns:240px minmax(0,1fr);gap:44px;align-items:start}
 .pg aside{border-left:2px solid var(--purple);padding-left:20px;color:var(--muted);font-size:15.5px}
 .pg aside h3{font-size:26px;color:var(--ink);margin-bottom:6px}
 .cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(290px,1fr));gap:18px;align-items:start}
 .cs{position:relative;background:color-mix(in srgb,var(--paper) 88%,transparent);border:1px solid var(--line);border-radius:10px;padding:22px 22px 18px;overflow:hidden;transition:transform .3s,box-shadow .3s}
-.cs::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#c4c7d4,#E4DDF8,#F3E0EB,#9381D9)}
-.cs:hover{transform:translateY(-3px);box-shadow:0 18px 30px -22px rgba(81,69,205,.55)}
+.cs::before{content:"";position:absolute;left:0;right:0;top:0;height:3px;background:linear-gradient(90deg,#c4c7d4,#E7EBF0,#EFEBE4,#5B7A9D)}
+.cs:hover{transform:translateY(-3px);box-shadow:0 18px 30px -22px rgba(31,58,96,.55)}
 .cs.open{grid-column:1/-1;transform:none}
 .cs.hasimg{display:grid;grid-template-columns:minmax(0,1fr);gap:14px;align-items:start}
 .cs.hasimg:not(.open) .cphoto{order:-1}
@@ -155,6 +156,7 @@ a.t{background:linear-gradient(90deg,var(--purple),var(--violet)) 0 100%/0 1.5px
 @keyframes in{from{opacity:0;transform:translateY(-5px)}to{opacity:1;transform:none}}
 .cphoto{margin:0}.cphoto img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;object-position:35% 40%;border-radius:6px 54px 6px 54px;border:1px solid var(--silver)}
 .cphoto img.nat{aspect-ratio:auto;height:auto;max-width:230px;border-radius:6px 40px 6px 40px}
+.cphoto img.slide{max-width:100%;border-radius:6px}
 .cphoto figcaption{font-size:13px;color:var(--muted);margin-top:6px}
 .contact{padding:70px 0 60px}
 .contact .big{font-family:"Cormorant Garamond",Georgia,serif;font-size:clamp(30px,5vw,56px);display:block;margin:8px 0 12px}
@@ -283,7 +285,7 @@ footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:1
 </main>
 
 <footer><div class="wrap"><span>© 2026 Nandin-Erdene Batjargal</span>
-<svg width="220" height="18" viewBox="0 0 220 18" aria-hidden="true"><defs><pattern id="mg" width="22" height="18" patternUnits="userSpaceOnUse"><path d="M2 16V2H18V12H8V7H13" fill="none" stroke="#9381D9" stroke-width="1.3"/></pattern></defs><rect width="220" height="18" fill="url(#mg)" opacity=".7"/></svg></div></footer>
+<svg width="220" height="18" viewBox="0 0 220 18" aria-hidden="true"><defs><pattern id="mg" width="22" height="18" patternUnits="userSpaceOnUse"><path d="M2 16V2H18V12H8V7H13" fill="none" stroke="#5B7A9D" stroke-width="1.3"/></pattern></defs><rect width="220" height="18" fill="url(#mg)" opacity=".7"/></svg></div></footer>
 
 <script>
 /* =====================================================================
@@ -309,8 +311,8 @@ var NODES = [
  {id:"honors", label:"Scholarships & Honors", o:2, t:140, d:"d", blurb:"Scholarships and honors."},
  {id:"notebook", label:"Personal Notebook", o:2, t:250, d:"d", blurb:"What I am curious about."},
  {id:"research", label:"Research", o:1, t:235, d:"u", blurb:"Tuberculosis research and data tools."},
- {id:"digital", label:"Digital Health & Innovation", o:1, t:75, d:"d", blurb:"Oral Health Passport and medical–dental integration."},
- {id:"policy", label:"Health Systems & Policy", o:0, t:60, d:"d", blurb:"Policy analysis and program planning."},
+ {id:"digital", label:"Digital Health & Innovation", o:1, t:75, d:"d", blurb:"Oral Health Passport, medical–dental integration and AI in health care."},
+ {id:"policy", label:"Health Systems & Policy", o:0, t:60, d:"d", blurb:"Policy memos, a Hill visit one-pager and program planning."},
  {id:"community", label:"Leadership & Community", o:2, t:330, d:"d", blurb:"Outreach, Digital Health Society, Youth for Regional Peace."}
 ];
 var COPY = {research:"Interests: health systems, digital health, infectious disease prevention, health equity.", digital:"Global Digital Health certificate in progress.", policy:"Health Systems and Policy, with coursework in health policy and program planning.", community:"Outreach, education and leading teams."};
@@ -326,11 +328,34 @@ var PROJECTS = [
  {sec:"digital", title:"Oral Health Passport", when:"2026, concept stage", summary:"A proposed patient-centered oral health record.",
   background:"An oral health record with an interactive dental map, referral tracking and patient-friendly summaries.",
   role:"Independent project.", methods:"Synthetic data only. No autonomous diagnoses."},
+ {sec:"digital", title:"The Epic Sepsis Model: A Critical Analysis", when:"December 2026, Johns Hopkins group project", summary:"A critical look at a predictive AI tool built into hospital health records.",
+  img:"photos/epic-sepsis-title.jpg", natural:true, slide:true, alt:"Title slide reading The Epic Sepsis Model, A predictive AI model, Group C, with the Johns Hopkins University logo", caption:"Group C final presentation",
+  background:"The Epic Sepsis Model scores adult hospital patients' sepsis risk every 15 minutes and alerts clinicians. It is widely used, but an independent 2021 validation found it missed 67% of sepsis cases, and only 12% of flagged patients had sepsis.",
+  role:"Group member. I led the section on regulation and oversight.",
+  contributions:["Identified regulatory gaps, including the clinical decision support exemption, the proprietary “black box” and limited post-market surveillance.","Proposed a two-tier, risk-based approach: federal premarket standards and transparency, plus hospital-level silent-mode testing, equity audits, continuous monitoring and an automatic shutoff."],
+  outcomes:"Conditional support: use the model as a supplementary screening tool, with local validation, equity monitoring, ongoing safety review and clinicians keeping the final decision.",
+  lessons:"Better prediction does not automatically mean better patient outcomes."},
  {sec:"digital", title:"Medical–Dental Integration", when:"2026, research interest", summary:"How oral and medical care can coordinate around the patient.",
   background:"In dental practice I taught patients how oral conditions relate to overall wellness.",
   objectives:"Interoperability, patient-centered referrals and care coordination."},
- {sec:"policy", title:"Extreme Risk Protection Orders", when:"2026, Johns Hopkins coursework", summary:"A policy memo on proposed legislation.",
-  role:"Author.", methods:"Legislation, public health evidence and stakeholder perspectives.", deliverables:"Policy memorandum."},
+ {sec:"policy", title:"Safe Streets and Roads for All", when:"December 2026, Johns Hopkins coursework", summary:"A policy memo urging the U.S. Senate to protect federal road safety funding.",
+  background:"About 36,640 people died in U.S. traffic crashes in 2025. The proposed BUILD America 250 Act would cut Safe Streets and Roads for All (SS4A) funding by 25%, from $5 billion to $3.75 billion.",
+  role:"Author, writing in the role of a public health policy advocate.",
+  methods:"The Safe System approach, NHTSA and CDC data, international comparison and interest group analysis (Heritage Foundation, National Association of Counties).",
+  deliverables:"Policy memorandum recommending SS4A funding at or above $5 billion.",
+  links:[["Read the policy memo (PDF)","files/road-safety-policy-memo.pdf"]]},
+ {sec:"policy", title:"Extreme Risk Protection Orders in Texas", when:"November 2026, Johns Hopkins coursework", summary:"A policy memo assessing a proposed Texas red flag law.",
+  background:"Texas recorded 4,389 firearm deaths in 2024. House Bill 218 would create extreme risk protection orders but, unlike most state laws, would require serious mental illness.",
+  role:"Author, writing as a legislative director to a member-elect.",
+  methods:"CDC mortality data, comparison with other state ERPO laws, peer-reviewed evaluations and interest group analysis (Texas Gun Sense, NAMI).",
+  deliverables:"Preliminary policy assessment.",
+  links:[["Read the policy memo (PDF)","files/erpo-policy-memo.pdf"]]},
+ {sec:"policy", title:"Rethinking Silver Fillings", when:"December 2026, mock Hill visit", summary:"A one-pager asking a Maryland delegate to sponsor a dental amalgam phaseout bill.",
+  background:"Maryland introduced at least six amalgam bills between 2009 and 2014 and enacted none. The proposal protects higher-risk patients first, then ends routine new amalgam fillings by December 31, 2028.",
+  role:"Author.",
+  methods:"FDA and EPA guidance, Maryland legislative history, Medicaid fee schedules and fiscal notes.",
+  deliverables:"Two-page legislative one-pager with four actions for Maryland.",
+  links:[["View the one-pager (PDF)","files/dental-amalgam-one-pager.pdf"]]},
  {sec:"policy", title:"Hypertension Medication Adherence", when:"2026, group project", summary:"Program planning for older adults in Baltimore City.",
   background:"Self-efficacy and medication adherence among older Black adults.", role:"Group member.", contributions:"Program planning exercise."},
  {sec:"community", title:"Rural Dental Outreach", when:"December 2022 to July 2023", summary:"Free dental care and education for children in rural communities.",
@@ -378,7 +403,7 @@ var RM=matchMedia("(prefers-reduced-motion: reduce)").matches;
 $("mbtn").onclick=function(){var o=$("navlist").classList.toggle("open");this.setAttribute("aria-expanded",o)};
 $("navlist").onclick=function(e){if(e.target.tagName==="A"){$("navlist").classList.remove("open");$("mbtn").setAttribute("aria-expanded","false")}};
 if(SITE.cv){$("cvbtn").href=SITE.cv;$("cvbtn").target="_blank";$("cvbtn").rel="noopener"}
-if(SITE.portrait){var pim=el("img");pim.src=SITE.portrait;pim.alt="Portrait of Nandin-Erdene Batjargal";pim.onerror=function(){pim.remove();$("pt").textContent="NB";$("pt").style.cssText+="display:grid;place-items:center;font-family:Cormorant Garamond,serif;font-size:56px;color:#5145CD"};$("pt").appendChild(pim)}
+if(SITE.portrait){var pim=el("img");pim.src=SITE.portrait;pim.alt="Portrait of Nandin-Erdene Batjargal";pim.onerror=function(){pim.remove();$("pt").textContent="NB";$("pt").style.cssText+="display:grid;place-items:center;font-family:Cormorant Garamond,serif;font-size:56px;color:#1F3A60"};$("pt").appendChild(pim)}
 $("rintro").textContent=COPY.research;$("dintro").textContent=COPY.digital;$("pintro").textContent=COPY.policy;$("cintro").textContent=COPY.community;
 $("tools").textContent="tools I’m learning: "+TOOLS;
 
@@ -390,7 +415,7 @@ ORBITS.forEach(function(o,i){sv+='<ellipse class="oe" id="oe'+i+'" cx="50" cy="5
  if(!RM){var d='M'+(50-o.rx)+' 50a'+o.rx+' '+o.ry+' 0 1 0 '+(2*o.rx)+' 0a'+o.rx+' '+o.ry+' 0 1 0 '+(-2*o.rx)+' 0';
  sv+='<g transform="rotate('+o.rot+' 50 50)"><circle class="sat" r="'+(.9+i*.2)+'"><animateMotion dur="'+(38+i*14)+'s" repeatCount="indefinite" path="'+d+'"/></circle><circle class="sat" r=".7"><animateMotion dur="'+(38+i*14)+'s" begin="-'+(18+i*7)+'s" repeatCount="indefinite" path="'+d+'"/></circle></g>'}});
 svg.innerHTML=sv;
-[[10,12,9,0,6,"#9381D9"],[30,33,6,-2,7,"#c4c7d4"],[89,10,8,-3,5.5,"#e9a9c9"],[95,40,6,-1,8,"#9381D9"],[5,62,7,-4,6.5,"#e9a9c9"],[91,66,9,-2,7.5,"#c4c7d4"],[58,95,7,-5,6,"#9381D9"],[28,93,6,-1,8,"#e9a9c9"],[72,41,5,-3,9,"#c4c7d4"],[51,3,7,-2,6,"#9381D9"]].forEach(function(s){
+[[10,12,9,0,6,"#5B7A9D"],[30,33,6,-2,7,"#c4c7d4"],[89,10,8,-3,5.5,"#B9A88A"],[95,40,6,-1,8,"#5B7A9D"],[5,62,7,-4,6.5,"#B9A88A"],[91,66,9,-2,7.5,"#c4c7d4"],[58,95,7,-5,6,"#5B7A9D"],[28,93,6,-1,8,"#B9A88A"],[72,41,5,-3,9,"#c4c7d4"],[51,3,7,-2,6,"#5B7A9D"]].forEach(function(s){
  var e=el("span","star",'<svg viewBox="0 0 10 10"><path d="M5 0l1.2 3.8L10 5 6.2 6.2 5 10 3.8 6.2 0 5l3.8-1.2z"/></svg>');
  e.style.cssText="left:"+s[0]+"%;top:"+s[1]+"%;--s:"+s[2]+"px;--l:"+s[3]+"s;--d:"+s[4]+"s;--c:"+s[5];e.setAttribute("aria-hidden","true");orb.appendChild(e)});
 NODES.forEach(function(n,i){
@@ -418,7 +443,7 @@ function caseStudy(p){
  d.appendChild(dl);
  btn.onclick=function(){var o=art.classList.toggle("open");btn.setAttribute("aria-expanded",o);btn.textContent=o?"Show less":"Read more"};
  main.appendChild(btn);main.appendChild(d);art.appendChild(main);
- if(p.img){var f=el("figure","cphoto");var im=el("img");im.src=p.img;im.alt=p.alt||p.title;if(p.natural)im.className="nat";im.onerror=function(){f.remove();art.classList.remove("hasimg")};f.appendChild(im);if(p.caption)f.appendChild(el("figcaption","",p.caption));art.appendChild(f)}
+ if(p.img){var f=el("figure","cphoto");var im=el("img");im.src=p.img;im.alt=p.alt||p.title;if(p.natural)im.className="nat"+(p.slide?" slide":"");im.onerror=function(){f.remove();art.classList.remove("hasimg")};f.appendChild(im);if(p.caption)f.appendChild(el("figcaption","",p.caption));art.appendChild(f)}
  return art}
 PROJECTS.forEach(function(p){$("cs-"+p.sec).appendChild(caseStudy(p))});
 function openCase(p){var a=$(p._id);if(!a.classList.contains("open"))a.querySelector(".more").click();setTimeout(function(){a.scrollIntoView({behavior:RM?"auto":"smooth",block:"center"});a.querySelector(".more").focus({preventScroll:true})},60)}
